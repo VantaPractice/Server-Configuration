@@ -1,0 +1,54 @@
+# Practice Servers
+
+Pracitce A: 
+  Node: NA1
+  Version: LATEST
+  Operator: VantaLIVE
+  System: Ubuntu Linux
+  MaxPlayers: 50
+Pracitce B: 
+  Node: NA1
+  Version: LATEST
+  Operator: VantaLIVE
+  System: Ubuntu Linux
+  MaxPlayers: 50
+Pracitce C: 
+  Node: NA1
+  Version: LATEST
+  Operator: VantaLIVE
+  System: Ubuntu Linux
+  MaxPlayers: 50
+
+# Hub Servers
+Hub A: 
+  Default: True
+  FallBack: True
+  Online: True
+Hub B: 
+  Default: False
+  FallBack: True
+  Online: False
+Hub C: 
+  Default: False
+  FallBack: True
+  Online: False
+
+# Limbo Servers
+
+Limbo A:
+  SUID_LIMBO: 33419831
+  Limbo-Online: True
+Limbo B:
+  SUID_LIMBO: 44029476
+  Limbo-Online: True
+
+# Proxy Servers
+
+Proxy A: 
+  Online: True
+  Port: 2000
+Proxy B: 
+  Online: True
+  Port: 25510
+  
+  
